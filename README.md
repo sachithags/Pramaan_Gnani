@@ -87,4 +87,6 @@ Six tests cover WAV hashing/recovery, timestamp and cache behavior, pilot source
 - Safe examples: `examples/` (the metadata and review rows are schema examples; the quality report is the actual aggregate output)
 - Shareable package: `submission/Pramaan_Gnani_Assignment_Submission.zip`
 
-Original and derived audio, `.env`, caches and review outputs are excluded from Git. The current local repository has no remote configured. It has not been published.
+Original and derived audio, `.env`, caches and review outputs are excluded from Git.
+
+Public source repository: https://github.com/sachithags/Pramaan_Gnani
