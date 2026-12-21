@@ -1,0 +1,21 @@
+{
+  "example_only": true,
+  "pipeline_version": "example",
+  "source_files_profiled": 1,
+  "source_files_attempted": 1,
+  "source_files_succeeded": null,
+  "source_files_failed": null,
+  "source_file_status": [
+    {
+      "source_filename": "example_source_001.wav",
+      "source_id": "example_source_001",
+      "source_sha256": null,
+      "status": "example_only",
+      "activity_candidate_count": null,
+      "duration_s": null,
+      "integrity": "not_measured",
+      "error": null
+    }
+  ],
+  "note": "Illustrative schema only; no source audio was included or processed for this example."
+}

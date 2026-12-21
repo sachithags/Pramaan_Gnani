@@ -1,0 +1,16 @@
+{
+  "pipeline_version": "0.1.4",
+  "target_sample_rate_hz": 16000,
+  "frame_ms": 30,
+  "hop_ms": 10,
+  "energy_floor_dbfs": -42.0,
+  "speech_candidate_min_s": 0.18,
+  "merge_gap_s": 0.28,
+  "chunk_target_s": 24.0,
+  "chunk_overlap_s": 1.5,
+  "utterance_min_s": 0.18,
+  "utterance_max_s": 15.0,
+  "review_low_rms_dbfs": -38.0,
+  "profile_silence_threshold_dbfs": -40.0,
+  "clipping_threshold": 0.999
+}

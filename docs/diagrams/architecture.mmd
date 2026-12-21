@@ -1,0 +1,15 @@
+flowchart LR
+  A[Read-only source ZIP] --> B[Inventory, WAV headers and SHA-256]
+  B --> C[PCM profile and signal indicators]
+  C --> D[Per-file hash/version cache]
+  D --> E[Energy activity candidates]
+  E --> F[Derived mono 16 kHz PCM16 clips]
+  F --> G[Eight selected pilot clips]
+  G --> H[Prisma v3 REST]
+  H --> I[Immutable raw response and mapping]
+  I --> J[Human pilot review]
+  J --> K[Review JSONL and report]
+  F --> L[Main manifest and exports]
+  L --> M[Main candidate review UI]
+  M --> L
+  H -. no full-corpus run yet .-> N[Full batch remains paused]

@@ -1,0 +1,19 @@
+{
+  "example_only": true,
+  "pipeline_version": "example",
+  "source_files_profiled": 1,
+  "source_files_with_segment_pass": 1,
+  "segments": 1,
+  "audio_paths_checked": 0,
+  "missing_audio_paths": null,
+  "accepted": 0,
+  "human_review": 1,
+  "rejected": 0,
+  "processing_failures": null,
+  "asr_attempted": 0,
+  "language_labelled_segments": 0,
+  "diarized_segments": 0,
+  "event_predicted_segments": 0,
+  "transcript_metrics": {"wer": null, "cer": null, "reason": "Illustrative schema only; no reference transcript."},
+  "note": "Illustrative template, not an observed project run. Null values are intentionally not metrics."
+}

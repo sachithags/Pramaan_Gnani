@@ -1,0 +1,8 @@
+flowchart LR
+  A[Source WAV in external ZIP] -->|member SHA-256| B[Inventory record]
+  A -->|source-relative start/end| C[Candidate segment record]
+  C --> D[Derived audio/<segment_id>.wav]
+  D -->|pilot selection references path and hash| E[Prisma request]
+  E --> F[Raw response JSON, request ID and status]
+  F --> G[pilot_human_review.jsonl]
+  G -->|separate corrected transcript/language| H[PILOT_HUMAN_REVIEW_REPORT.md]

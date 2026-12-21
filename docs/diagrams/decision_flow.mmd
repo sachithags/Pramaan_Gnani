@@ -1,0 +1,17 @@
+flowchart TD
+  A[Energy activity candidate] --> B[Candidate WAV and source timestamps]
+  B --> C{Prisma status on selected pilot only}
+  C -->|Non-empty transcript| D[Model output; not verified]
+  C -->|Empty transcript| E[Keep empty; may be ASR miss]
+  C -->|Failed or not run| F[Record status; no fabricated text]
+  D --> G[Human review required]
+  E --> G
+  F --> G
+  G --> H{Reviewer decision}
+  H -->|CORRECT / partial| I[Retain correction separately]
+  H -->|INCORRECT / NON_SPEECH| J[Review outcome recorded]
+  H -->|UNCLEAR / EMPTY| K[Keep uncertain / empty]
+  I --> L[Candidate remains review-gated until explicit dataset policy]
+  J --> L
+  K --> L
+  B -. main 6,475 candidates .-> M[HUMAN_REVIEW; no auto-accept]

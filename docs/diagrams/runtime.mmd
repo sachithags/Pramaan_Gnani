@@ -1,0 +1,13 @@
+flowchart LR
+  subgraph Local_Windows_runtime
+    A[Python CLI: profile/segment/export/pilot]
+    B[Local source archive and generated outputs]
+    C[Streamlit pilot review interface]
+    D[JSONL review records and Markdown reports]
+    A <--> B
+    C <--> B
+    C --> D
+  end
+  A -->|selected clips only; 30 s REST maximum| E[External Gnani Prisma v3 REST API]
+  E -->|HTTP response and raw JSON| B
+  F[Future: local VAD, event classifier and diarization; unavailable/not run] -.-> A
