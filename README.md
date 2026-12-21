@@ -1,7 +1,5 @@
 # Pramaan: Evidence-Gated Multilingual ASR Dataset Curation Pipeline
 
-**Gnani AI Assignment | 21 December 2026**
-
 ## 1. Project overview
 
 Pramaan is an evidence-gated audio dataset curation pipeline designed to transform large collections of unlabelled, multilingual conversational recordings into traceable, reviewable and quality-controlled speech datasets.
